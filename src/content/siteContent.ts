@@ -154,6 +154,12 @@ export const events: Event[] = [
     description: 'Join our hackathon where teams will use data to solve problems in business, science, or social impact. Build projects, collaborate under time constraints, and showcase your data science skills!',
   },
   {
+    month: 'Nov', day: '9', title: 'AI & College Education: Fireside Chat with Professor Kevin Jamieson', year: '2026', time: '6:30 PM - 8:00 PM',
+    location: 'WFS 201', description: 'A joint session with the China Entrepreneurship Network (CEN) featuring Professor Kevin Jamieson on how AI is shaping the college experience.',
+    instagram: {url: 'https://www.instagram.com/p/Df58uyVCxB6/', label: 'View Recap Post'},
+    details: [{ heading: 'Event Highlights', paragraphs: ['Hosted in collaboration with the China Entrepreneurship Network (CEN), this meeting featured Professor Kevin Jamieson exploring how AI is transforming the college experience, what students are learning, and how to make the most of these tools in an increasingly AI-driven world.']}]
+  },
+  {
     month: 'May', day: '16', title: 'EverybodyHacks', year: '2026', time: '9:00 AM - 6:00 PM', location: 'Maple Great Room',
     description: 'A beginner-friendly, one-day hackathon hosted by GEODAT, Data Science Society, iQueeries, and Notion @ UW.',
     instagram: { url: 'https://www.instagram.com/p/DXzt5mHkiAj/?img_index=1', label: 'View Information Post' },
