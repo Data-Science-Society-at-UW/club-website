@@ -153,6 +153,12 @@ export const events: Event[] = [
     month: 'TBD', day: '', title: 'Data Science Hackathon', year: '', time: 'TBD', location: 'TBD', upcoming: true,
     description: 'Join our hackathon where teams will use data to solve problems in business, science, or social impact. Build projects, collaborate under time constraints, and showcase your data science skills!',
   },
+ {
+    month: 'Nov', day: '19', title: 'Machine Learning & Data Science Internship Workshop', year: '2026', time: '6:30 PM - 8:30 PM',
+    location: 'MEB 238', description: 'A crash course presentation on securing DS/ML internships, followed by a Q&A panel with industry leaders and networking.',
+    instagram: {url: 'https://www.instagram.com/p/Df0YXGtCACW/', label: 'View Information Post'},
+    details: [{ heading: 'Workshop Agenda', bullets: ['Presentation: Crash course on securing a DS/ML internship', 'Q&A: Panel discussion with industry members', 'Networking: Connect with speakers, officers, and fellow students'] }, { heading: 'Featured Speakers', bullets: ['Apara Venkat — Senior Data Scientist @ Microsoft (Fmr. Ph.D. in Statistics @ UW)', 'Wenhao Pan — Applied Scientist Intern @ Amazon, MLE Intern @ Pinterest (Ph.D. in Statistics @ UW)', 'Rohan Pandey — AI Engineer @ DigitalOcean (Fmr. ACMS @ UW)', 'Amrit Sharma — SDE Intern @ Amazon, MLE Intern @ Snap (ACMS @ UW)'] }]
+  },
   {
     month: 'Nov', day: '9', title: 'AI & College Education: Fireside Chat with Professor Kevin Jamieson', year: '2026', time: '6:30 PM - 8:00 PM',
     location: 'WFS 201', description: 'A joint session with the China Entrepreneurship Network (CEN) featuring Professor Kevin Jamieson on how AI is shaping the college experience.',
