@@ -32,7 +32,7 @@ export function EventsPage() {
       </PageIntro>
       <section className="events-upcoming-section">
         <div className="section-frame">
-          {upcoming.map((event) => <EventItem key={event.title} event={event} />)}
+          {upcoming.map((event) => <EventItem key={`${event.title}-${event.year}-${event.month}-${event.day}`} event={event} />)}
         </div>
       </section>
       <section className="events-past-section section-light">
@@ -43,7 +43,7 @@ export function EventsPage() {
           </div>
           <div className="event-timeline">
             <span className="event-timeline-line" data-event-line aria-hidden="true" />
-            {past.map((event) => <EventItem key={event.title} event={event} />)}
+            {past.map((event) => <EventItem key={`${event.title}-${event.year}-${event.month}-${event.day}`} event={event} />)}
           </div>
         </div>
       </section>
